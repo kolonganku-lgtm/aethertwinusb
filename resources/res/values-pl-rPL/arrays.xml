@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Standardowe (0)</item>
+        <item>Lekkie obniżenie taktowania (1)</item>
+        <item>Średnie obniżenie taktowania (2)</item>
+        <item>Maksymalne obniżenie taktowania (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Użyj ustawienia urządzenia</item>
+        <item>Pionowy</item>
+        <item>Poziomy</item>
+        <item>Według czujnika</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Dodaj łatkę</item>
+        <item>Edytuj łatki</item>
+        <item>Usuń łatki</item>
+        <item>Ustaw łatki</item>
+        <item>Zamknij menu</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Wyłączony (normalny współczynnik proporcji)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Bez</item>
+        <item>Standardowe (Domyślne)</item>
+        <item>Dodatkowe + zachowaj znak</item>
+        <item>Pełne</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Wyłączone (domyślnie)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Rozciągnij</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Minimalne</item>
+        <item>Podstawowy (domyślny)</item>
+        <item>Średnie</item>
+        <item>Intensywne</item>
+        <item>Pełne</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Automatyczny (domyślny)</item>
+        <item>Wyłączone</item>
+        <item>Minimalne</item>
+        <item>Częściowe</item>
+        <item>Pełne</item>
+        <item>Agresywne</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Wyłączone</item>
+        <item>Skalowany</item>
+        <item>Nieskalowany (domyślnie)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Automatyczne</item>
+        <item>Wymuś wyłączenie</item>
+        <item>Wymuś włączenie</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Wyłączone (Domyślne)</item>
+        <item>Standardowe (Wierzchołkowe)</item>
+        <item>Szczególne (Teksturowe)</item>
+        <item>Szczególne (Teksturowe - agresywne)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Bez</item>
+        <item>Splatanie (Od góry)</item>
+        <item>Splatanie (Od dołu)</item>
+        <item>Podskoki (Od góry)</item>
+        <item>Podskoki (Od dołu)</item>
+        <item>Mieszanie (Od góry)</item>
+        <item>Mieszanie (Od dołu)</item>
+        <item>Automatycznie</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automatyczny (domyślny)</item>
+        <item>Wyłączone</item>
+        <item>Podstawowy (Generuj Mips)</item>
+        <item>Pełny (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>W oprogramowaniu</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Wyłączone (Domyślne)</item>
+        <item>Pół</item>
+        <item>Pełne</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Najbliższy-Sąsiad (Punkt)</item>
+        <item>Dwuliniowe (wymuszone)</item>
+        <item>Dwuliniowe (PS2)</item>
+        <item>Dwuliniowe (Wymuszone wyłączając Sprite)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Brak</item>
+        <item>Częściowe</item>
+        <item>Pełne (Hash Cache)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Wyłączone (domyślnie)</item>
+        <item>Włączone (PS2)</item>
+        <item>Włączone (wymuszone)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Bez</item>
+        <item>Filtr linii skanu</item>
+        <item>Filtr \"po przekątnej\"</item>
+        <item>Filtr \"trójkątów\"</item>
+        <item>Filtr \"falowanie\"</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x natywne</item>
+        <item>2x natywne</item>
+        <item>3x natywne</item>
+        <item>4x natywne</item>
+        <item>5x natywne</item>
+        <item>6x natywne</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Intensywna synchronizacja)</item>
+        <item>1 klatka</item>
+        <item>2 klatki</item>
+        <item>3 klatki</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Do najbliższego</item>
+        <item>Do minus nieskończoności</item>
+        <item>Do nieskończoności</item>
+        <item>Do zera (Domyślne)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Wyłączone</item>
+        <item>Włączone</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Brak</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Ogólne</item>
+        <item>System</item>
+        <item>Grafika</item>
+        <item>Audio</item>
+        <item>Karty Pamięci</item>
+        <item>Lista Gier</item>
+        <item>BIOS</item>
+        <item>Zaawansowane</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Port 1</item>
+        <item>Port 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Bez</item>
+        <item>Kontroler bez gałek</item>
+        <item>Jedna gałka analogowa</item>
+        <item>Dwie gałki analogowe</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Najbliższa</item>
+        <item>Liniowa</item>
+        <item>Sześcienna</item>
+        <item>Hermite\'a</item>
+        <item>Catmulla-Roma</item>
+        <item>Gaussa (Rekomendowana)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (rekomendowane)</item>
+        <item>Async Mix</item>
+        <item>Bez</item>
+    </array>
+    <array name="theme_entries">
+        <item>Zgodnie z systemem</item>
+        <item>Jasny</item>
+        <item>Ciemny</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Zmień stopień przezroczystości</item>
+        <item>Dodaj/Usuń przyciski</item>
+        <item>Przesuń przyciski</item>
+        <item>Zmień rozmiar przycisków</item>
+        <item>Przywróć domyślny układ</item>
+        <item>Wyjdź z edytora</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Bez</item>
+        <item>Standardowe (Domyślne)</item>
+        <item>Dodatkowe</item>
+        <item>Dodatkowe + zachowaj znak</item>
+    </array>
+</resources>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normal (0)</item>
+        <item>Underclock Leve (1)</item>
+        <item>Underclock Moderado (2)</item>
+        <item>Underclock Máximo (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Usar Ajustes del Sistema</item>
+        <item>Vertical</item>
+        <item>Horizontal</item>
+        <item>Basado en el Sensor</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Añadir Parche</item>
+        <item>Editar Parches</item>
+        <item>Eliminar Parches</item>
+        <item>Habilitar/Deshabilitar Parches</item>
+        <item>Cerrar Menú</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Apagado (Usar Relación de Aspecto Normal)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Ninguno</item>
+        <item>Normal (Por defecto)</item>
+        <item>Extra + Preservar Señal</item>
+        <item>Completo</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Desactivado (Por Defecto)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>x16</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Estirar</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Mínimo</item>
+        <item>Básico (Por Defecto)</item>
+        <item>Medio</item>
+        <item>Alto</item>
+        <item>Completo</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Automático (Por Defecto)</item>
+        <item>Apagado</item>
+        <item>Mínimo</item>
+        <item>Parcial</item>
+        <item>Completo</item>
+        <item>Agresivo</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Apagado</item>
+        <item>Escalado</item>
+        <item>Sin Escalado (Por Defecto)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Automático</item>
+        <item>Desactivado Forzado</item>
+        <item>Forzar Activado</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Apagado (Por Defecto)</item>
+        <item>Normal (Vertex)</item>
+        <item>Especial (Textura)</item>
+        <item>Especial (Textura - Agresivo)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Ninguno</item>
+        <item>Entrelazar (Campo Superior Primero)</item>
+        <item>Entrelazar (Campo Inferior Primero)</item>
+        <item>Bob (Campo Superior Primero)</item>
+        <item>Bob (Campo Inferior Primero)</item>
+        <item>Blend (Campo Superior Primero)</item>
+        <item>Blend (Campo Inferior Primero)</item>
+        <item>Automático</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automático (Por Defecto)</item>
+        <item>Apagado</item>
+        <item>Básico (Generar Mips)</item>
+        <item>Completo (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Software</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Desactivado (Por defecto)</item>
+        <item>Intermedio</item>
+        <item>Completo</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Siguiente Más Cercano (Punto)</item>
+        <item>Bilinear (Forzado)</item>
+        <item>Bilinear (PS2)</item>
+        <item>Bilinear (Forzar Exclusion de Sprites)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Ninguno</item>
+        <item>Parcial</item>
+        <item>Completo (Hash Cache)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Desactivado (Por Defecto)</item>
+        <item>Habilitado (PS2)</item>
+        <item>Habilitar (Forzado)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Ninguno</item>
+        <item>Filtro Línea de Escaneo</item>
+        <item>Filtro Diagonal</item>
+        <item>Filtro Triangular</item>
+        <item>Filtro de Ondas</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Nativo</item>
+        <item>2x Nativo</item>
+        <item>3x Nativo</item>
+        <item>4x Nativo</item>
+        <item>5x Nativo</item>
+        <item>6x Nativo</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Sync. Forzada)</item>
+        <item>1 Fotograma</item>
+        <item>2 Fotogramas</item>
+        <item>3 Fotogramas</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Redondear</item>
+        <item>Hacia Infinito Negativo</item>
+        <item>Hacia Infinito Positivo</item>
+        <item>Hacia Cero/Truncar (Por Defecto)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Deshabilitado</item>
+        <item>Habilitado</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Ninguno</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>General</item>
+        <item>Sistema</item>
+        <item>Gráficos</item>
+        <item>Audio</item>
+        <item>Memory Cards</item>
+        <item>Lista de Juegos</item>
+        <item>BIOS</item>
+        <item>Avanzado</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Puerto 1</item>
+        <item>Puerto 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Sin Controles en Pantalla</item>
+        <item>Mando Digital</item>
+        <item>Mando con un Analógico</item>
+        <item>Mando con Analógico Dual</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Cercano</item>
+        <item>Lineal</item>
+        <item>Cúbico</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>Gaussian (Recomendado)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (Recomendado)</item>
+        <item>Mezcla Asíncrona</item>
+        <item>Ninguno</item>
+    </array>
+    <array name="theme_entries">
+        <item>Mismo que el Sistema</item>
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Cambiar Opacidad</item>
+        <item>Agregar/Quitar Botones</item>
+        <item>Mover Botones</item>
+        <item>Redimensionar Botones</item>
+        <item>Reiniciar Disposición</item>
+        <item>Salir del Editor</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Ninguno</item>
+        <item>Normal (Por Defecto)</item>
+        <item>Extra</item>
+        <item>Extra + Preservar Señal</item>
+    </array>
+</resources>

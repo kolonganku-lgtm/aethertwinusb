@@ -1,0 +1,6 @@
+package p2;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface d<T> {
+    f g();
+}

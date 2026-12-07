@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#03a9f4</color>
+    <color name="colorMainBackground">#202124</color>
+    <color name="colorPrimary">#000000</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorToolbarBackground">#303134</color>
+    <color name="emulationActivityPauseBackground">#cc000000</color>
+    <color name="fab_background">#222222</color>
+</resources>

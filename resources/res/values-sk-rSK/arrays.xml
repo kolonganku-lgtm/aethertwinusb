@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normálne (0)</item>
+        <item>Mierne Podtaktovanie (1)</item>
+        <item>Stredné Podtaktovanie (2)</item>
+        <item>Maximálne Podtaktovanie (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Použiť Nastavenie Zariadenia</item>
+        <item>Na výšku</item>
+        <item>Na šírku</item>
+        <item>Použiť Senzor</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Pridať Zaplátu</item>
+        <item>Zmeniť Zapláty</item>
+        <item>Vymazať Zapláty</item>
+        <item>Aktivovať Zapláty</item>
+        <item>Zatvoriť Menu</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Žiadne</item>
+        <item>Normálne (Predvolené)</item>
+        <item>Extra + Zachovať Označenie</item>
+        <item>Celé</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Roztiahnuť</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Minimálne</item>
+        <item>Basic (Default)</item>
+        <item>Stredné</item>
+        <item>Vysoké</item>
+        <item>Celé</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Automatický</item>
+        <item>Vynútene Zakázať</item>
+        <item>Vynútene Povoliť</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Vypnuté (Predvolené)</item>
+        <item>Normálne (Vertex)</item>
+        <item>Špeciálne (Textúra)</item>
+        <item>Špeciálne (Textúra - Agresívne)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Žiadne</item>
+        <item>Weave (Top Field First)</item>
+        <item>Weave (Bottom Field First)</item>
+        <item>Bob (Top Field First)</item>
+        <item>Bob (Bottom Field First)</item>
+        <item>Blend (Top Field First)</item>
+        <item>Blend (Bottom Field First)</item>
+        <item>Automatický</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automatic (Default)</item>
+        <item>Vypnuté</item>
+        <item>Basic (Generate Mips)</item>
+        <item>Full (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Softvér</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Vypnuté (Predvolené)</item>
+        <item>Polovica</item>
+        <item>Celé</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Žiadne</item>
+        <item>Skenovací Filter</item>
+        <item>Diagonálni Filter</item>
+        <item>Trojuholníkový Filter</item>
+        <item>Vlnový Filter</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Natívne</item>
+        <item>2x Natívne</item>
+        <item>3x Natívne</item>
+        <item>4x Natívne</item>
+        <item>5x Natívne</item>
+        <item>6x Natívne</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Silná Synchronizácia)</item>
+        <item>1 Snímok</item>
+        <item>2 Snímky</item>
+        <item>3 Snímky</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Smerom Najbližšie</item>
+        <item>Smerom Negatívne Infinity</item>
+        <item>Smerom Pozitívne Infinity</item>
+        <item>Smerom Nula/Chop (Predvolené)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Vypnuté</item>
+        <item>Povolené</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Všeobecné</item>
+        <item>Systém</item>
+        <item>Grafika</item>
+        <item>Zvuk</item>
+        <item>Memory Cards</item>
+        <item>Game List</item>
+        <item>BIOS</item>
+        <item>Advanced</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Port 1</item>
+        <item>Port 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Žiadne</item>
+        <item>Digitálny Pad</item>
+        <item>Jeden Analóg Pad</item>
+        <item>Duálny Analóg Pad</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Najbližší</item>
+        <item>Lineárne</item>
+        <item>Kubický</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>Gaussian (Odporúčané)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (Odporúčané)</item>
+        <item>Async Mix</item>
+        <item>Žiadne</item>
+    </array>
+    <array name="theme_entries">
+        <item>Prispôsobiť sa systému</item>
+        <item>Svetlý</item>
+        <item>Tmavý</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Zmeniť Viditeľnosť</item>
+        <item>Pridať/Odobrať Tlačítka</item>
+        <item>Presunúť Tlačítka</item>
+        <item>Zmeniť Veľkosť Tlačítok</item>
+        <item>Resetovať Rozloženie</item>
+        <item>Vypnúť Editor</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Žiadne</item>
+        <item>Normálne (Predvolené)</item>
+        <item>Extra</item>
+        <item>Extra + Zachovať Označenie</item>
+    </array>
+</resources>

@@ -1,0 +1,103 @@
+--- a/sources/xyz/aethersx2/android/EmulationSurfaceView.java
++++ b/sources/xyz/aethersx2/android/EmulationSurfaceView.java
+@@ -77,6 +77,18 @@
+         this.f4998g = false;
+     }
+ 
++    /**
++     * Returns an identity for one Android input-device instance.
++     * The descriptor alone is not unique for some identical Twin USB pads.
++     * The Android device ID keeps their controller slots separate while connected.
++     */
++    public static String getControllerDescriptor(InputDevice inputDevice) {
++        if (inputDevice == null) {
++            return "";
++        }
++        return inputDevice.getDescriptor() + "#android-id=" + inputDevice.getId();
++    }
++
+     public static boolean c(InputDevice inputDevice) {
+         if (inputDevice == null) {
+             return false;
+@@ -201,7 +213,7 @@
+                 if (e(device)) {
+                     this.f4998g = true;
+                 }
+-                String descriptor = device.getDescriptor();
++                String descriptor = getControllerDescriptor(device);
+                 int size = arrayList2.size();
+                 for (int i5 = i3; i5 < arrayList2.size(); i5++) {
+                     if (((NativeLibrary.InputDeviceInfo) arrayList2.get(i5)).descriptor.equals(descriptor)) {
+@@ -211,7 +223,7 @@
+                 }
+                 if (size == arrayList2.size()) {
+                     NativeLibrary.InputDeviceInfo inputDeviceInfo = new NativeLibrary.InputDeviceInfo();
+-                    inputDeviceInfo.descriptor = device.getDescriptor();
++                    inputDeviceInfo.descriptor = descriptor;
+                     inputDeviceInfo.vibratorManager = vibratorArr;
+                     inputDeviceInfo.vibrators = vibratorArr;
+                     arrayList2.add(inputDeviceInfo);
+--- a/sources/xyz/aethersx2/android/ControllerBindingPreference.java
++++ b/sources/xyz/aethersx2/android/ControllerBindingPreference.java
+@@ -74,7 +74,7 @@
+             int id = -1;
+             for (int i4 : InputDevice.getDeviceIds()) {
+                 InputDevice device = InputDevice.getDevice(i4);
+-                if (device != null && device.getDescriptor().equals(strTrim)) {
++                if (device != null && EmulationSurfaceView.getControllerDescriptor(device).equals(strTrim)) {
+                     strTrim = device.getName();
+                     id = device.getId();
+                     break;
+@@ -248,7 +248,7 @@
+                         Vibrator vibrator2 = vibratorManager.getVibrator(vibratorIds[i7]);
+                         if (vibrator2 != null && vibrator2.hasVibrator()) {
+                             Object[] objArr = new Object[i4];
+-                            objArr[i5] = device.getDescriptor();
++                            objArr[i5] = EmulationSurfaceView.getControllerDescriptor(device);
+                             objArr[1] = Integer.valueOf(i8);
+                             String str = String.format("%s/Vibrator%d", objArr);
+                             String strS = S(str);
+@@ -271,7 +271,7 @@
+                         i3 = 0;
+                     } else {
+                         i3 = 0;
+-                        String str2 = String.format("%s/Vibrator0", device.getDescriptor());
++                        String str2 = String.format("%s/Vibrator0", EmulationSurfaceView.getControllerDescriptor(device));
+                         if (TextUtils.equals(this.T, S(str2))) {
+                             size = arrayList.size();
+                         }
+--- a/sources/e3/p.java
++++ b/sources/e3/p.java
+@@ -84,7 +84,7 @@
+         }
+         this.f3671h = i3;
+         Object[] objArr = new Object[3];
+-        objArr[0] = inputDevice.getDescriptor();
++        objArr[0] = EmulationSurfaceView.getControllerDescriptor(inputDevice);
+         objArr[1] = Character.valueOf(z3 ? '+' : '-');
+         objArr[2] = Integer.valueOf(i3);
+         String str = String.format("%s/%cAxis%d", objArr);
+@@ -201,12 +201,12 @@
+                 dismiss();
+                 return true;
+             }
+-            this.f3669f = device.getDescriptor();
++            this.f3669f = EmulationSurfaceView.getControllerDescriptor(device);
+             c();
+             dismiss();
+             return true;
+         }
+-        String str = String.format("%s/Button%d", device.getDescriptor(), Integer.valueOf(keyEvent.getKeyCode()));
++        String str = String.format("%s/Button%d", EmulationSurfaceView.getControllerDescriptor(device), Integer.valueOf(keyEvent.getKeyCode()));
+         String str2 = String.format("%s[%d]/Button%d", device.getName(), Integer.valueOf(device.getId()), Integer.valueOf(keyEvent.getKeyCode()));
+         if (a(str)) {
+             return true;
+@@ -232,7 +232,7 @@
+         if (this.f3667d != 1) {
+             return super.onKeyDown(i3, keyEvent);
+         }
+-        if (a(String.format("%s/Button%d", device.getDescriptor(), Integer.valueOf(keyEvent.getKeyCode())))) {
++        if (a(String.format("%s/Button%d", EmulationSurfaceView.getControllerDescriptor(device), Integer.valueOf(keyEvent.getKeyCode())))) {
+             c();
+             dismiss();
+         }

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normaal (0)</item>
+        <item>Licht Onderklokken (1)</item>
+        <item>Gematigd Onderklokken (2)</item>
+        <item>Maximaal Onderklokken (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Apparaatinstellingen Gebruiken</item>
+        <item>Portret</item>
+        <item>Landschap</item>
+        <item>Automatisch Draaiien</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Patch Toevoegen</item>
+        <item>Patches Bewerken</item>
+        <item>Patches Wissen</item>
+        <item>Patches Aan/Uit</item>
+        <item>Menu Sluiten</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Uit (Normale Beeldverhouding Gebruiken)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Geen</item>
+        <item>Normaal (Standaard)</item>
+        <item>Extra + Behoud Teken</item>
+        <item>Volledig</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Uitgeschakeld (Standaard)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Volledig Scherm</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Minimum</item>
+        <item>Basis (Standaard)</item>
+        <item>Gemiddeld</item>
+        <item>Hoog</item>
+        <item>Volledig</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Automatisch (Standaard)</item>
+        <item>Uit</item>
+        <item>Minimum</item>
+        <item>Gedeeltelijk</item>
+        <item>Volledig</item>
+        <item>Agressief</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Uit</item>
+        <item>Geschaald</item>
+        <item>Ongeschaald (Standaard)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Automatisch</item>
+        <item>Geforceerd Uitschakelen</item>
+        <item>Geforceerd Inschakelen</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Uit (Standaard)</item>
+        <item>Normaal (Hoekpunt)</item>
+        <item>Speciaal (Textuur)</item>
+        <item>Speciaal (Textuur - Agressief)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Geen</item>
+        <item>Gewoven (Bovenste Veld Eerst)</item>
+        <item>Gewoven (Onderste Veld Eerst)</item>
+        <item>Bob (Bovenste Veld Eerst)</item>
+        <item>Bob (Onderste Veld Eerst)</item>
+        <item>Vermengen (Bovenste Veld Eerst)</item>
+        <item>Vermengen (Onderste Veld Eerst)</item>
+        <item>Automatisch</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automatisch (Standaard)</item>
+        <item>Uit</item>
+        <item>Basis (Genereer Mips)</item>
+        <item>Volledig (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Software</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Uit (Standaard)</item>
+        <item>Half</item>
+        <item>Vol</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Dichtstbijzijnde-Buur (Punt)</item>
+        <item>Bilineair (Geforceerd)</item>
+        <item>Bilineair (PS2)</item>
+        <item>Bilineair (Geforceerd Uitgesloten Van Sprite)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Uitgeschakeld (Standaard)</item>
+        <item>Ingeschakeld (PS2)</item>
+        <item>Ingeschakeld (Geforceerd)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Geen</item>
+        <item>Scanlijn Filter</item>
+        <item>Diagonaal Filter</item>
+        <item>Driehoek Filter</item>
+        <item>Golf Filter</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Origineel</item>
+        <item>2x Origineel</item>
+        <item>3x Origineel</item>
+        <item>4x Origineel</item>
+        <item>5x Origineel</item>
+        <item>6x Origineel</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Harde Synchronisatie)</item>
+        <item>1 Beeld in wachtrij</item>
+        <item>2 Beelden in wachtrij</item>
+        <item>3 Beelden in wachtrij</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Naar Dichtstbijzijnde</item>
+        <item>Naar Negatieve Oneindigheid</item>
+        <item>Naar Positieve Oneindigheid</item>
+        <item>Naar Zero/Chop (Standaard)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Uitgeschakeld</item>
+        <item>Ingeschakeld</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Geen</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Algemeen</item>
+        <item>Systeem</item>
+        <item>Grafisch</item>
+        <item>Audio</item>
+        <item>Geheugenkaarten</item>
+        <item>Spellenlijst</item>
+        <item>BIOS</item>
+        <item>Geavanceerd</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Poort 1</item>
+        <item>Poort 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Geen</item>
+        <item>Digitale Pad</item>
+        <item>Enkele Analoge Pad</item>
+        <item>Dubbele Analoge Pad</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Dichtstbijzijnde</item>
+        <item>Lineair</item>
+        <item>Kubisch</item>
+        <item>Hermiet</item>
+        <item>Catmull-Rom</item>
+        <item>Gaussisch (Aanbevolen)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>Tijdsuitrekking (aanbevolen)</item>
+        <item>Asynchroon Mixen</item>
+        <item>Geen</item>
+    </array>
+    <array name="theme_entries">
+        <item>Volg systeemsinstelling</item>
+        <item>Licht</item>
+        <item>Donker</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Veranderen Doorzichtigheid</item>
+        <item>Knoppen Toevoegen/Verwijderen</item>
+        <item>Knoppen Verplaatsen</item>
+        <item>Knopgrootte Aanpassen</item>
+        <item>Lay-out Resetten</item>
+        <item>Tekstverwerker Afsluiten</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Geen</item>
+        <item>Normaal (Standaard)</item>
+        <item>Extra</item>
+        <item>Extra + Behoud Teken</item>
+    </array>
+</resources>

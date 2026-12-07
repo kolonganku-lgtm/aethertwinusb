@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (-1)</item>
+        <item>180% (-2)</item>
+        <item>300% (-3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>通常 (0)</item>
+        <item>低いアンダークロック (1)</item>
+        <item>程々のアンダークロック (2)</item>
+        <item>最大のアンダークロック (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>デバイスの設定を使用</item>
+        <item>縦画面</item>
+        <item>横画面</item>
+        <item>自動回転</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>パッチを追加</item>
+        <item>パッチを編集する</item>
+        <item>パッチをクリアする</item>
+        <item>パッチをトグル</item>
+        <item>メニューを閉じる</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>なし</item>
+        <item>通常 (デフォルト)</item>
+        <item>エキストラ＋符号保持</item>
+        <item>フル</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>画面に合わせる</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>最低</item>
+        <item>Basic (Default)</item>
+        <item>中</item>
+        <item>高</item>
+        <item>フル</item>
+        <item>最高</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>自動</item>
+        <item>強制的に無効化</item>
+        <item>強制的に有効化</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>オフ (デフォルト)</item>
+        <item>通常 (バーテックス)</item>
+        <item>スペシャル (テキスト)</item>
+        <item>スペシャル（テクスチャ-アグレッシブ）</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>なし</item>
+        <item>Weave (上のフィールドが最初)</item>
+        <item>Weave (下のフィールドが最初)</item>
+        <item>Bob (上のフィールドが最初)</item>
+        <item>Bob (下のフィールドが最初)</item>
+        <item>ブレンド (上のフィールドが最初)</item>
+        <item>ブレンド (下のフィールドが最初)</item>
+        <item>自動</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automatic (Default)</item>
+        <item>オフ</item>
+        <item>Basic (Generate Mips)</item>
+        <item>Full (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>ソフトウェア</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>オフ (デフォルト)</item>
+        <item>ハーフ</item>
+        <item>フル</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>なし</item>
+        <item>スキャンラインフィルター</item>
+        <item>ダイアゴナルフィルター</item>
+        <item>トライアングルフィルタ</item>
+        <item>ウェーブフィルタ</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x ネイティブ</item>
+        <item>2x ネイティブ</item>
+        <item>3x ネイティブ</item>
+        <item>4x ネイティブ</item>
+        <item>5x ネイティブ</item>
+        <item>6x ネイティブ</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (ハード同期)</item>
+        <item>1 フレーム</item>
+        <item>２フレーム</item>
+        <item>３フレーム</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>最近接</item>
+        <item>負の無限大</item>
+        <item>正の無限大</item>
+        <item>切り捨て (デフォルト)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>無効</item>
+        <item>有効</item>
+    </array>
+    <array name="settings_tabs">
+        <item>一般設定</item>
+        <item>システム</item>
+        <item>グラフィック</item>
+        <item>オーディオ</item>
+        <item>Memory Cards</item>
+        <item>Game List</item>
+        <item>BIOS</item>
+        <item>Advanced</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>ポート 1</item>
+        <item>ポート 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>なし</item>
+        <item>デジタルパッド</item>
+        <item>シングルアナログパッド</item>
+        <item>デュアルアナログパッド</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>最近接</item>
+        <item>直線</item>
+        <item>キュービック</item>
+        <item>エルミート</item>
+        <item>Catmull-Rom</item>
+        <item>ガウシアン (推薦)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (推奨)</item>
+        <item>Async Mix</item>
+        <item>なし</item>
+    </array>
+    <array name="theme_entries">
+        <item>システムと同じ</item>
+        <item>ライトモード</item>
+        <item>ダークモード</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>透明度を変更</item>
+        <item>ボタンを追加/削除</item>
+        <item>ボタンを移動</item>
+        <item>ボタンのサイズを変更</item>
+        <item>レイアウトをリセット</item>
+        <item>エディターを終了する</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>なし</item>
+        <item>通常 (デフォルト)</item>
+        <item>エキストラ</item>
+        <item>エキストラ＋符号保持</item>
+    </array>
+</resources>

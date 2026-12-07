@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Нормально (0)</item>
+        <item>Незначительное замедление (1)</item>
+        <item>Умеренное замедление (2)</item>
+        <item>Максимальное замедление (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>По выбору системы</item>
+        <item>Портретная</item>
+        <item>Ландшафтная</item>
+        <item>По датчику положения</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Добавить патч</item>
+        <item>Редактор патчей</item>
+        <item>Удалить патчи</item>
+        <item>Вкл./выкл. патчи</item>
+        <item>Закрыть меню</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Откл. (использовать исходный формат)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Нет</item>
+        <item>Обычный (по умолчанию)</item>
+        <item>Доп. + Сохранять знак</item>
+        <item>Полный</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Отключено (по умолчанию)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Растягивать</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Минимальная</item>
+        <item>Базовая (по умолчанию)</item>
+        <item>Средняя</item>
+        <item>Высокая</item>
+        <item>Полная</item>
+        <item>Ультра</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Автоматически (по умолчанию)</item>
+        <item>Откл.</item>
+        <item>Минимум</item>
+        <item>Частично</item>
+        <item>Полный</item>
+        <item>Агрессивно</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Откл.</item>
+        <item>С масштабированием</item>
+        <item>Без масштабирования (по умолчанию)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Автоматически</item>
+        <item>Принудительно отключено</item>
+        <item>Принудительно включено</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Отключено (по умолчанию)</item>
+        <item>Обычное (вершины)</item>
+        <item>Специальное (текстуры)</item>
+        <item>Специальное (текстуры - агрессивно)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Нет</item>
+        <item>Weave (сначала верхнее поле)</item>
+        <item>Weave (сначала нижнее поле)</item>
+        <item>Bob (сначала верхнее поле)</item>
+        <item>Bob (сначала нижнее поле)</item>
+        <item>Смешивать (сначала верхнее поле)</item>
+        <item>Смешивать (сначала нижнее поле)</item>
+        <item>Автоматически</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Автоматически (по умолчанию)</item>
+        <item>Отключено</item>
+        <item>Базовое (генерация Mips)</item>
+        <item>Полное (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Программный</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Отключено (по умолчанию)</item>
+        <item>До половины</item>
+        <item>До целого</item>
+    </array>
+    <array name="gs_sw_extra_threads_entries">
+        <item>Нет (отладка)</item>
+        <item>1 поток</item>
+        <item>2 потока</item>
+        <item>3 потока</item>
+        <item>4 потока</item>
+        <item>5 потоков</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Методом ближайшего соседа (точечная)</item>
+        <item>Билинейная (принудительно)</item>
+        <item>Билинейная (PS2)</item>
+        <item>Билинейная (принудительно, исключая спрайты)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Нет</item>
+        <item>Частичная</item>
+        <item>Полная (кэш хеша)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Отключено (по умолчанию)</item>
+        <item>Включено (PS2)</item>
+        <item>Включено (принудительно)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Нет</item>
+        <item>Чересстрочный фильтр</item>
+        <item>Диагональный фильтр</item>
+        <item>Треугольный фильтр</item>
+        <item>Волновой фильтр</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x нативное</item>
+        <item>2x нативное</item>
+        <item>3x нативное</item>
+        <item>4x нативное</item>
+        <item>5x нативное</item>
+        <item>6x нативное</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (жёсткая привязка)</item>
+        <item>1 кадр</item>
+        <item>2 кадра</item>
+        <item>3 кадра</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>К ближайшему</item>
+        <item>К минус бесконечности</item>
+        <item>К плюс бесконечности</item>
+        <item>К нулю/обрезать (по умолчанию)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Отключено</item>
+        <item>Включено</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Нет</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Основные</item>
+        <item>Система</item>
+        <item>Графика</item>
+        <item>Аудио</item>
+        <item>Карты памяти</item>
+        <item>Список игр</item>
+        <item>BIOS</item>
+        <item>Расширенные</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Порт 1</item>
+        <item>Порт 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Нет</item>
+        <item>Цифровой геймпад</item>
+        <item>Аналоговый, один стик</item>
+        <item>Аналоговый, два стика</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Ближайший сосед</item>
+        <item>Линейный</item>
+        <item>Кубический</item>
+        <item>Эрмита</item>
+        <item>Катмулла-Рома</item>
+        <item>Гаусса (рекомендовано)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>Растяжение по времени (рекомендовано)</item>
+        <item>Асинхронное смешивание</item>
+        <item>Нет</item>
+    </array>
+    <array name="theme_entries">
+        <item>Системная настройка</item>
+        <item>Светлая</item>
+        <item>Тёмная</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Настроить видимость</item>
+        <item>Добавить/убрать кнопки</item>
+        <item>Положение кнопок</item>
+        <item>Размер кнопок</item>
+        <item>Сбросить макет</item>
+        <item>Закрыть редактор</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Нет</item>
+        <item>Обычный (по умолчанию)</item>
+        <item>Дополнительный</item>
+        <item>Доп. + Сохранять знак</item>
+    </array>
+</resources>

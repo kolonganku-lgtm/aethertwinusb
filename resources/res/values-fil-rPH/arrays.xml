@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normal (0)</item>
+        <item>Mahinang Underclocking (1)</item>
+        <item>Katamtaman na Underclock (2)</item>
+        <item>Malakas na Underclock (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Gamitin ang device setting</item>
+        <item>Patayo</item>
+        <item>Pahiga</item>
+        <item>Nakabase sa sensor</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Magdagdag ng Patch</item>
+        <item>I-edit ang mga Patches</item>
+        <item>I-clear ang mga Patches</item>
+        <item>I-toggle ang mga Patches</item>
+        <item>Close Menu</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Nakapatay(Gamitin ang normal na aspect ratio)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Wala</item>
+        <item>Normal (Default)</item>
+        <item>Extra + I-preserba ang Sign</item>
+        <item>Puno</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Nakapatay (Default)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Banatin</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Pinakamahina</item>
+        <item>Basic (Default)</item>
+        <item>Katamtaman</item>
+        <item>Mataas</item>
+        <item>Puno</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Automatic (Default)</item>
+        <item>Off</item>
+        <item>Pinakakakaunti</item>
+        <item>Bahagya</item>
+        <item>Buo</item>
+        <item>Agressibo</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Off</item>
+        <item>Scaled</item>
+        <item>Unscaled (Default)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Awtomatik</item>
+        <item>Pwersahang I-disable</item>
+        <item>Pwersahang I-enable</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Nakapatay (Default)</item>
+        <item>Normal (Vertex)</item>
+        <item>Espesyal (Textura)</item>
+        <item>Espesyal (Agresibo sa Textura)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Wala</item>
+        <item>Weave (Itaas na Field Muna)</item>
+        <item>Weave (Ibabang Field Muna)</item>
+        <item>Bob (Itaas na Field Muna)</item>
+        <item>Bob (Ibabang Field Muna)</item>
+        <item>Blend (Itaas na Field Muna)</item>
+        <item>Blend (Ibabang Field Muna)</item>
+        <item>Awtomatik</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Automatic (Default)</item>
+        <item>Nakapatay</item>
+        <item>Basic (Generate Mips)</item>
+        <item>Full (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Software</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Nakapatay (Default)</item>
+        <item>Kalahati</item>
+        <item>Puno</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Nearest-Neighbor (Point)</item>
+        <item>Bilinear (Forced)</item>
+        <item>Bilinear (PS2)</item>
+        <item>Bilinear (Forced Excluding Sprite)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Nakapatay</item>
+        <item>Bahagyang nakabukas</item>
+        <item>Naka-bukas (Hash Cache)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Nakapatay(default)</item>
+        <item>Nakabukas (PS2)</item>
+        <item>Nakabukas (Pwersado)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Wala</item>
+        <item>Scanline Filter</item>
+        <item>Diagonal na Filter</item>
+        <item>Triangular na Filter</item>
+        <item>Wave Filter</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Native</item>
+        <item>2x Native</item>
+        <item>3x Native</item>
+        <item>4x Native</item>
+        <item>5x Native</item>
+        <item>6x Native</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Matindi na Sync)</item>
+        <item>1 Frame</item>
+        <item>2 Frames</item>
+        <item>3 Frames</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Patungo sa Pinakamalapit</item>
+        <item>Patungo sa Negitibong Infinity</item>
+        <item>Patungo sa Positibong Infinity</item>
+        <item>Patungong Zero/Chop (Default)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Nakapatay</item>
+        <item>Nakabukas</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>None</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Pangkalahatan</item>
+        <item>Systema</item>
+        <item>Grapiks</item>
+        <item>Tunog</item>
+        <item>Memory Cards</item>
+        <item>Game List</item>
+        <item>BIOS</item>
+        <item>Mga Advanced Settings</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Port 1</item>
+        <item>Port 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Wala</item>
+        <item>Digital na Pad</item>
+        <item>Isang Analog na Pad</item>
+        <item>Dalawang Analog na Pad</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Pinakamalapit</item>
+        <item>Linear</item>
+        <item>Cubik</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>Gaussian (I-rerekomenda)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (I-rerekomenda)</item>
+        <item>Async Mix</item>
+        <item>Wala</item>
+    </array>
+    <array name="theme_entries">
+        <item>Sumunod sa systema</item>
+        <item>Maliwanag</item>
+        <item>Dilim</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Baguhin ang Opacity</item>
+        <item>Magdagdag/Magbawas ng mga Buttons</item>
+        <item>I-lipat ang mga Buttons</item>
+        <item>Palakihin/Paliliitin ang mga Buttons</item>
+        <item>I-balik sa dati ang Layout</item>
+        <item>Umalis sa Editor</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Wala</item>
+        <item>Normal (Default)</item>
+        <item>Extra</item>
+        <item>Extra + I-preserba ang Sign</item>
+    </array>
+</resources>

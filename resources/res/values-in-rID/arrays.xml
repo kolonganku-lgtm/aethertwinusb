@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normal (0)</item>
+        <item>Underclock Ringan (1)</item>
+        <item>Underclock Sedang (2)</item>
+        <item>Underclock Maksimum (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Ikuti Setelan Sistem</item>
+        <item>Tegak</item>
+        <item>Lanskap</item>
+        <item>Berdasarkan Sensor</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Tambah Kode</item>
+        <item>Ubah Patch</item>
+        <item>Hapus Patch</item>
+        <item>Nyalakan/Matikan Kode</item>
+        <item>Tutup Menu</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Mati (Gunakan Aspek Rasio Normal)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Tidak Ada</item>
+        <item>Normal (Bawaan)</item>
+        <item>Ekstra + Simpan Tanda</item>
+        <item>Penuh</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Matikan (Bawaan)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Rentangkan</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>Minimum</item>
+        <item>Dasar (Bawaan)</item>
+        <item>Sedang</item>
+        <item>Tinggi</item>
+        <item>Penuh</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Otomatis (Bawaan)</item>
+        <item>Mati</item>
+        <item>Minimum</item>
+        <item>Sebagian</item>
+        <item>Penuh</item>
+        <item>Agresif</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Mati</item>
+        <item>Berskala</item>
+        <item>Tanpa Skala (Bawaan)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Otomatis</item>
+        <item>Nonaktifkan Paksa</item>
+        <item>Aktifkan Paksa</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Mati (Bawaan)</item>
+        <item>Normal (Vertex)</item>
+        <item>Spesial (Tekstur)</item>
+        <item>Spesial (Tekstur - Agresif)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Tidak Ada</item>
+        <item>Berbelok (Bagian Atas Terlebih Dahulu)</item>
+        <item>Berbelok (Bagian Bawah Terlebih Dahulu)</item>
+        <item>Bertolakan (Bagian Atas Terlebih Dahulu)</item>
+        <item>Bertolakan (Bagian Bawah Terlebih Dahulu)</item>
+        <item>Campuran (Bagian Atas terlebih dahulu)</item>
+        <item>Campuran (Bidang Bawah Didahulukan)</item>
+        <item>Otomatis</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Otomatis (Bawaan)</item>
+        <item>Mati</item>
+        <item>Dasar (Menghasilkan Mips)</item>
+        <item>Penuh (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Perangkat Lunak</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Mati (Bawaan)</item>
+        <item>Setengah</item>
+        <item>Penuh</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>Nearest-Neighbor (Titik)</item>
+        <item>Bilinear (Paksa)</item>
+        <item>Bilinear (PS2)</item>
+        <item>Bilinear (Paksa Tanpa Sprite)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Tidak Ada</item>
+        <item>Sebagian</item>
+        <item>Penuh (Hash Cache)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Matikan (Bawaan)</item>
+        <item>Aktifkan (PS2)</item>
+        <item>Aktifkan (Paksa)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Tidak ada</item>
+        <item>Filter Scanline</item>
+        <item>Filter Diagonal</item>
+        <item>Filter Segitiga</item>
+        <item>Filter Wave</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Resolusi</item>
+        <item>2x Resolusi</item>
+        <item>3x Resolusi</item>
+        <item>4x Resolusi</item>
+        <item>5x Resolusi</item>
+        <item>6x Resolusi</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Sinkronisasi Berat)</item>
+        <item>1 Frame</item>
+        <item>2 Frame</item>
+        <item>3 Frame</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>Menuju Terdekat</item>
+        <item>Menuju Negatif Tidak Terbatas</item>
+        <item>Menuju Positif Tidak Terbatas</item>
+        <item>Menuju Nol/Chop (Bawaan)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Nonaktif</item>
+        <item>Aktif</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Tidak Ada</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Umum</item>
+        <item>Sistem</item>
+        <item>Grafis</item>
+        <item>Audio</item>
+        <item>Kartu Memori</item>
+        <item>Daftar Permainan</item>
+        <item>BIOS</item>
+        <item>Opsi Lanjutan</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Port 1</item>
+        <item>Port 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Tidak ada</item>
+        <item>Tombol Pad Digital</item>
+        <item>Satu Tombol Analog</item>
+        <item>Dua Analog</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>Terdekat</item>
+        <item>Linear</item>
+        <item>Kubik</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>Gaussian (Disarankan)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>TimeStretch (Disarankan)</item>
+        <item>Async Mix</item>
+        <item>Tidak ada</item>
+    </array>
+    <array name="theme_entries">
+        <item>Ikuti Setelan Sistem</item>
+        <item>Terang</item>
+        <item>Gelap</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Ubah Transparansi</item>
+        <item>Tambah/Hapus Tombol</item>
+        <item>Ubah Posisi Tombol</item>
+        <item>Ubah Ukuran Tombol</item>
+        <item>Reset Tata Letak</item>
+        <item>Keluar Dari Editor</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Tidak Ada</item>
+        <item>Normal (Bawaan)</item>
+        <item>Ekstra</item>
+        <item>Ekstra + Simpan Tanda</item>
+    </array>
+</resources>

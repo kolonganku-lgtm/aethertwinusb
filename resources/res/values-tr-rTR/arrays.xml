@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>Normal (0)</item>
+        <item>Hafif Hız Azaltma \"Underclock\" (1)</item>
+        <item>Orta Hız Azaltma \"Underclock\" (2)</item>
+        <item>Maksimum Hız Azaltma \"Underclock\" (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>Cihaz Ayarını Kullan</item>
+        <item>Dikey</item>
+        <item>Yatay</item>
+        <item>Sensör Tabanlı</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>Yama Ekle</item>
+        <item>Yamaları Düzenle</item>
+        <item>Yamaları Temizle</item>
+        <item>Yamaları Aç/Kapat</item>
+        <item>Menüyü Kapat</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>Kapalı (En-boy oranını koru)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>Hiçbiri</item>
+        <item>Normal (Varsayılan)</item>
+        <item>Ekstra + İşareti Koru</item>
+        <item>Tam</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>Devre Dışı (Varsayılan)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>Genişlet</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>En Düşük</item>
+        <item>Basit (Varsayılan)</item>
+        <item>Orta</item>
+        <item>Yüksek</item>
+        <item>Tam</item>
+        <item>Ultra</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>Otomatik (Varsayılan)</item>
+        <item>Kapalı</item>
+        <item>En Düşük</item>
+        <item>Kısmen</item>
+        <item>Tam</item>
+        <item>Agresif</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>Kapalı</item>
+        <item>Ölçeklendirilmiş</item>
+        <item>Ölçeklendirilmemiş (Varsayılan)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>Otomatik</item>
+        <item>Devre dışı bırakmaya zorla</item>
+        <item>Etkinleştirmeye zorla</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>Kapalı (Varsayılan)</item>
+        <item>Normal (Vertex)</item>
+        <item>Özel (Doku)</item>
+        <item>Özel (Doku - Agresif)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>Hiçbiri</item>
+        <item>Örgü (Önce Üst Bölüm)</item>
+        <item>Örgü (Önce Alt Bölüm)</item>
+        <item>Bob (Önce Üst Bölüm)</item>
+        <item>Bob (Önce Alt Bölüm)</item>
+        <item>Karıştır (Önce Üst Bölüm)</item>
+        <item>Karıştır (Önce Alt Bölüm)</item>
+        <item>Otomatik</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>Otomatik (Varsayılan)</item>
+        <item>Kapalı</item>
+        <item>Basit (Mips Oluştur)</item>
+        <item>Tam (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Yazılımsal</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>Kapalı (Varsayılan)</item>
+        <item>Yarım</item>
+        <item>Tam</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>En Yakın</item>
+        <item>İki Yönlü (Zorla)</item>
+        <item>İki Yönlü (PS2)</item>
+        <item>İki Yönlü (Sprite Hariç Zorla)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>Hiçbiri</item>
+        <item>Kısmen</item>
+        <item>Tam (Karma Önbellek)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>Devre Dışı (Varsayılan)</item>
+        <item>Etkin (PS2)</item>
+        <item>Etkinleştir (Zorla)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>Hiçbiri</item>
+        <item>Tarama Çizgisi Filtresi</item>
+        <item>Diyagonal Filtre</item>
+        <item>Üçgen Filtre</item>
+        <item>Dalgalı Filtre</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x Doğal Çözünürlük</item>
+        <item>2x Doğal Çözünürlük</item>
+        <item>3x Doğal Çözünürlük</item>
+        <item>4x Doğal Çözünürlük</item>
+        <item>5x Doğal Çözünürlük</item>
+        <item>6x Doğal Çözünürlük</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (Zorlu Senkronize)</item>
+        <item>1 Kare</item>
+        <item>2 Kareler</item>
+        <item>3 Kareler</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>En Yakına Doğru</item>
+        <item>Negatif Sonsuza Doğru</item>
+        <item>Pozitif Sonsuza Doğru</item>
+        <item>Sıfıra Doğru/Kes (Varsayılan)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>Devre Dışı</item>
+        <item>Etkin</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>Hiçbiri</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>Genel</item>
+        <item>Sistem</item>
+        <item>Grafikler</item>
+        <item>Ses</item>
+        <item>Hafıza Kartları</item>
+        <item>Oyun Listesi</item>
+        <item>BIOS</item>
+        <item>Gelişmiş</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>Bağlantı Noktası 1</item>
+        <item>Bağlantı Noktası 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>Hiçbiri</item>
+        <item>Dijital Ped</item>
+        <item>Tek Analog Ped</item>
+        <item>Çift Analog Ped</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>En Yakın</item>
+        <item>Doğrusal</item>
+        <item>Kübik</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>Gauss (Önerilir)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>ZamanUzatması (Önerilir)</item>
+        <item>Asenkron Karışım</item>
+        <item>Hiçbiri</item>
+    </array>
+    <array name="theme_entries">
+        <item>Sistemi Takip Et</item>
+        <item>Aydınlık</item>
+        <item>Karanlık</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>Opaklığı Değiştir</item>
+        <item>Ekle/Kaldır Düğmeleri</item>
+        <item>Düğmeleri Hareket Ettir</item>
+        <item>Düğmeleri Yeniden Boyutlandır</item>
+        <item>Düzeni Sıfırla</item>
+        <item>Editörden Çık</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>Hiçbiri</item>
+        <item>Normal (Varsayılan)</item>
+        <item>Ekstra</item>
+        <item>Ekstra + İşareti Koru</item>
+    </array>
+</resources>

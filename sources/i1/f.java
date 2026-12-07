@@ -1,0 +1,17 @@
+package i1;
+
+import android.animation.TypeEvaluator;
+import android.graphics.Matrix;
+
+/* JADX INFO: loaded from: classes.dex */
+public class f implements TypeEvaluator<Matrix> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final float[] f4117a = new float[9];
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final float[] f4118b = new float[9];
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final Matrix f4119c = new Matrix();
+}

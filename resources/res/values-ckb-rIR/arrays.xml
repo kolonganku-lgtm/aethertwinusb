@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="ee_cycle_rate_entries">
+        <item>50% (-3)</item>
+        <item>60% (-2)</item>
+        <item>75% (-1)</item>
+        <item>100% (0)</item>
+        <item>130% (1)</item>
+        <item>180% (2)</item>
+        <item>300% (3)</item>
+    </array>
+    <array name="ee_cycle_skip_entries">
+        <item>ئاسایی (0)</item>
+        <item>شکاندنی خێرایی نەرم (1)</item>
+        <item>شکاندنی خێرایی مامناوەندی (2)</item>
+        <item>شکاندنی خێرایی ئەوپەڕیی (3)</item>
+    </array>
+    <array name="emulation_activity_orientation_entries">
+        <item>بەکارهێنانی رێکخستنەکانی ئامێر</item>
+        <item>ستوونی</item>
+        <item>ئاسۆیی</item>
+        <item>لەسەر بنەمای هەستەوەر</item>
+    </array>
+    <array name="emulation_patches_menu">
+        <item>زیادکردنی فەن</item>
+        <item>دەستکاریکردنی فەنەکان</item>
+        <item>سڕینەوەی فەنەکان</item>
+        <item>جێگیرکردنی فەنەکان</item>
+        <item>داخستنی لیست</item>
+    </array>
+    <array name="fmv_aspect_ratio_entries">
+        <item>کوژاندنەوەی (بەکارهێنانی ڕووکاری ڕێژە ئاسایی)</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="fpu_clamp_mode_entries">
+        <item>هیچ</item>
+        <item>ئاسایی (نموونەیی)</item>
+        <item>زیادە + نیشانەی پاراستن</item>
+        <item>تەواو</item>
+    </array>
+    <array name="gs_anisotropic_filtering_entries">
+        <item>ناچالاک (بنەڕەت)</item>
+        <item>2x</item>
+        <item>4x</item>
+        <item>8x</item>
+        <item>16x</item>
+    </array>
+    <array name="gs_aspect_ratio_entries">
+        <item>کشان پڕ بەشاشە</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </array>
+    <array name="gs_blending_entries">
+        <item>نزمترین</item>
+        <item>سەرەتایی (بنەڕەت)</item>
+        <item>ناوەند</item>
+        <item>بەرز</item>
+        <item>تەواو</item>
+        <item>ئەوپەڕی</item>
+    </array>
+    <array name="gs_crc_hack_entries">
+        <item>خودکار (بنەڕەت)</item>
+        <item>کوژاندنەوە</item>
+        <item>نزمترین</item>
+        <item>نیوەتەواو</item>
+        <item>تەواو</item>
+        <item>بەھەڵمەت</item>
+    </array>
+    <array name="gs_dithering_entries">
+        <item>کوژاندنەوە</item>
+        <item>پێوەر</item>
+        <item>بێ پێوەر (بنەڕەت)</item>
+    </array>
+    <array name="gs_half_bottom_override_entries">
+        <item>خودکار</item>
+        <item>هێز لە کارخراوە</item>
+        <item>هێز چالاککراوە</item>
+    </array>
+    <array name="gs_half_pixel_offset_entries">
+        <item>وەستاندن (نموونەیی)</item>
+        <item>نۆڕماڵ (Vertex)</item>
+        <item>تایبەت (Texture)</item>
+        <item>تایبەتی (Texture - Aggressive)</item>
+    </array>
+    <array name="gs_interlace_entries">
+        <item>هیچ</item>
+        <item>چنراو (یەکەم کایەی سەرەوە)</item>
+        <item>چنراو (یەکەم کایەی خوارەوە)</item>
+        <item>هەژێندراو (یەکەم کایەی سەرەوە)</item>
+        <item>هەژێندراو (یەکەم کایەی خوارەوە)</item>
+        <item>تێکەڵکردن (یەکەم کایەی سەرەوە)</item>
+        <item>تێکەڵکردن (یەکەم کایەی خوارەوە)</item>
+        <item>خودکار</item>
+    </array>
+    <array name="gs_mipmap_entries">
+        <item>خودکار (بنەڕەت)</item>
+        <item>کوژاندنەوە</item>
+        <item>سەرەتایی (دروستکردنی mips)</item>
+        <item>تەواو (PS2 Mips)</item>
+    </array>
+    <array name="gs_renderer_entries">
+        <item>OpenGL</item>
+        <item>Software</item>
+        <item>Vulkan</item>
+    </array>
+    <array name="gs_round_sprite_entries">
+        <item>وەستاندن (نموونەیی)</item>
+        <item>نیوە</item>
+        <item>تەواو</item>
+    </array>
+    <array name="gs_texture_filtering_entries">
+        <item>نزیکترین-دراوسێ (خاڵ)</item>
+        <item>دوانەهێڵی (بەزۆر)</item>
+        <item>دوانەهێڵی (وەک PS2)</item>
+        <item>دوانەهێڵی (بەزۆر بەدەرکردنی Sprite)</item>
+    </array>
+    <array name="gs_texture_preloading_entries">
+        <item>هیچ</item>
+        <item>بەشێک</item>
+        <item>تەواو (بیرگەی حەشارگەکردنی کاتی)</item>
+    </array>
+    <array name="gs_trilinear_filtering_entries">
+        <item>ناچالاک (بنەڕەت)</item>
+        <item>چالاکە (PS2)</item>
+        <item>چالاکە (بەزۆر)</item>
+    </array>
+    <array name="gs_tv_shader_entries">
+        <item>هیچ</item>
+        <item>فلتەری Scanline</item>
+        <item>فلتەری Diagonal</item>
+        <item>فلتەری Triangle</item>
+        <item>فلتەری Wave</item>
+    </array>
+    <array name="gs_upscale_entries">
+        <item>1x کوالێتی گرافیک</item>
+        <item>2x کوالێتی گرافیک</item>
+        <item>3x کوالێتی گرافیک</item>
+        <item>4x کوالێتی گرافیک</item>
+        <item>5x کوالێتی گرافیک</item>
+        <item>6x کوالێتی گرافیک</item>
+    </array>
+    <array name="gs_vsync_queue_size_entries">
+        <item>0 (هاودەمکردنی سەخت)</item>
+        <item>1 چوارچێوە</item>
+        <item>2 چوارچێوە</item>
+        <item>3 چوارچێوە</item>
+    </array>
+    <array name="round_mode_entries">
+        <item>بەرەو نزیکترین</item>
+        <item>بەرەو بێکۆتایی نەرێنی</item>
+        <item>بەرەو بێکۆتایی ئەرێنی</item>
+        <item>بەرەو Zero/Chop (نموونەیی)</item>
+    </array>
+    <array name="settings_boolean_entries">
+        <item>لەکارخراوە</item>
+        <item>چالاککراوە</item>
+    </array>
+    <array name="settings_controller_type_entries">
+        <item>هیچ</item>
+        <item>DualShock 2</item>
+    </array>
+    <array name="settings_tabs">
+        <item>گشتی</item>
+        <item>سیستەم</item>
+        <item>گرافیک</item>
+        <item>دەنگ</item>
+        <item>میمۆری کارت</item>
+        <item>لیستی یاری</item>
+        <item>BIOS</item>
+        <item>پێشکەوتوو</item>
+    </array>
+    <array name="settings_touchscreen_controller_port_entries">
+        <item>دەروازە 1</item>
+        <item>دەروازە 2</item>
+    </array>
+    <array name="settings_touchscreen_controller_view_entries">
+        <item>هیچ</item>
+        <item>کۆنتڕۆڵی دوگمەیی بێ گێڕ</item>
+        <item>کۆنترۆڵی تاک گێڕی</item>
+        <item>کۆنتڕۆڵی جووت گێڕ</item>
+    </array>
+    <array name="spu_interpolation_entries">
+        <item>نزیکترین</item>
+        <item>بەھێڵ</item>
+        <item>شەشپاڵویی</item>
+        <item>Hermite</item>
+        <item>Catmull-Rom</item>
+        <item>گاوسیان (پێشنیارکراو)</item>
+    </array>
+    <array name="spu_sync_mode_entries">
+        <item>درێژکردنەوەی کات (پێشنیارکراو)</item>
+        <item>تێکەڵەی ناهاوێشتە</item>
+        <item>هیچ</item>
+    </array>
+    <array name="theme_entries">
+        <item>بەپێی سیستەم</item>
+        <item>ڕووناک</item>
+        <item>تاریک</item>
+    </array>
+    <array name="touchscreen_layout_menu">
+        <item>گۆڕینی ڕوونی دوگمە</item>
+        <item>زیادکردن/لابدردنی دوگمەکان</item>
+        <item>جوڵاندنی دوگمە</item>
+        <item>گۆڕینی قەبارەی دوگمەکان</item>
+        <item>دوبارە ڕێکخستنەوەی نەخشە</item>
+        <item>دەرچوون لە دەستکاریکردن</item>
+    </array>
+    <array name="vu_clamp_mode_entries">
+        <item>هیچ</item>
+        <item>ئاسایی (نموونەیی)</item>
+        <item>زیادە</item>
+        <item>زیادە + نیشانەی پاراستن</item>
+    </array>
+</resources>
