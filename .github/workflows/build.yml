@@ -1,0 +1,32 @@
+name: Repository preflight
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Inspect project and report build readiness
+        shell: bash
+        run: |
+          set +e
+          echo "## AetherSX2 Twin USB preflight" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Project version: 0.1.0-twin-usb" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Source export: JADX/decompiler reconstruction" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f ./gradlew ] && find . -maxdepth 3 \( -name build.gradle -o -name build.gradle.kts \) -print -quit | grep -q .; then
+            echo "Gradle wrapper and build file detected." >> "$GITHUB_STEP_SUMMARY"
+            echo "This workflow does not assume task names or signing configuration. Inspect the project before enabling APK compilation."
+          else
+            echo "**APK build not available yet.** No Gradle wrapper and/or Gradle build files were found." >> "$GITHUB_STEP_SUMMARY"
+            echo "This uploaded package is a decompiler export, not a complete Android Studio project. See README.md." >> "$GITHUB_STEP_SUMMARY"
+            echo "Preflight completed; no APK was generated."
+          fi
